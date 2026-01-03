@@ -1,0 +1,114 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* FULL LANDING PAGE BACKGROUND IMAGE */
+body {
+    font-family: Arial, sans-serif;
+
+    background-image: url("bgimg.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+/* Navbar */
+.navbar {
+    background: rgba(11, 102, 35, 0.9);
+    color: white;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.menu {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Hero Section */
+.hero {
+    min-height: 100vh; /* FULL SCREEN */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    color: white;
+    position: relative;
+    background: rgba(0, 0, 0, 0.6);
+}
+
+/* Common Sections with glass effect */
+.about,
+.batches,
+.contact {
+    padding: 50px 20px;
+    text-align: center;
+    color: white;
+    background: rgba(0, 0, 0, 0.6);
+}
+
+/* Registration Section */
+.registration {
+    padding: 50px 20px;
+    text-align: center;
+    background: rgba(255, 255, 255, 0.95);
+}
+
+.registration form {
+    max-width: 500px;
+    margin: auto;
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.registration label {
+    display: block;
+    text-align: left;
+    margin-top: 10px;
+}
+
+.registration input,
+.registration select {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+}
+
+.registration button {
+    margin-top: 15px;
+    background: #0B6623;
+    color: white;
+    border: none;
+    padding: 10px;
+    width: 100%;
+    cursor: pointer;
+}
+
+.message {
+    margin-top: 15px;
+    color: green;
+    font-weight: bold;
+}
+
+/* Footer */
+footer {
+    background: rgba(11, 102, 35, 0.9);
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
